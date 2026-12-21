@@ -33,6 +33,8 @@ Depois, no repositório novo:
 | `.github/workflows/pr.yml` | Pipeline do PR (`module-pipeline`); `pipeline / Result` é o único check exigido |
 | `.github/workflows/recheck.yml` | Reavalia título e evidência quando o PR é editado |
 | `.github/workflows/release.yml` | Release a cada merge na `main` e publicação no PyPI (trusted publishing, environment `pypi`) |
+| `.github/workflows/code-standardize.yml` | Em PR pronto para a `main` e em push na `epic/**`: o bot ordena os imports com o Ruff e atualiza o grafo (`graphify-out/`) na própria branch |
+| `.graphifyignore` | O que o graphify não lê |
 | `.github/workflows/dev-release.yml` | Dev release manual `X.Y.Z-dev.N`, só como pre-release no GitHub |
 
 ## Versionamento
