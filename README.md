@@ -14,8 +14,8 @@ Depois, no repositório novo:
 
 | Onde | Trocar |
 |---|---|
-| `pyproject.toml` | `name` (`mc-<nome>`), `description`, `Repository`, `packages` e `known_first_party` |
-| `src/mc_module/` | Nome da pasta para `mc_<nome>` |
+| `pyproject.toml` | `name` (`maria-cacau-<nome>`, prefixo que o PyPI aceita; nomes curtos como `mc-x` costumam colidir), `description`, `Repository`, `packages` e `known_first_party` |
+| `src/maria_cacau_module/` | Nome da pasta para `maria_cacau_<nome>` |
 | `tests/test_import.py` | Imports do pacote |
 | `README.md` | Este texto, pelo do módulo |
 
@@ -27,8 +27,8 @@ Depois, no repositório novo:
 
 | Caminho | O que é |
 |---|---|
-| `src/mc_module/` | Código do pacote |
-| `src/mc_module/testing/` | Dublês públicos dos serviços externos que o módulo chama, para os testes de quem consome |
+| `src/maria_cacau_module/` | Código do pacote |
+| `src/maria_cacau_module/testing/` | Dublês públicos dos serviços externos que o módulo chama, para os testes de quem consome |
 | `tests/` | Testes unitários |
 | `.github/workflows/pr.yml` | Pipeline do PR (`module-pipeline`); `pipeline / Result` é o único check exigido |
 | `.github/workflows/recheck.yml` | Reavalia título e evidência quando o PR é editado |
