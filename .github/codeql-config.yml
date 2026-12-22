@@ -1,0 +1,6 @@
+# Lido pela configuração automática do CodeQL, pela propriedade `github-codeql-config-file` do repositório.
+name: CodeQL
+
+# Servidores falsos e dados de exemplo dos testes dão alarme falso.
+paths-ignore:
+  - "tests/**"
