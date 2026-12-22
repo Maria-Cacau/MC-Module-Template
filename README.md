@@ -20,8 +20,8 @@ Depois, no repositório novo:
 | `README.md` | Este texto, pelo do módulo |
 
 > [!NOTE]
-> O template copia só os arquivos. Configurações, rulesets, labels e o cadastro no PyPI seguem o checklist
-> do `Maria-Cacau-Docs` (`workflow/novo-repositorio.md`).
+> O template copia só os arquivos. Configurações, rulesets, labels, proteções de segurança e o cadastro no PyPI
+> seguem o checklist do `Maria-Cacau-Docs` (`workflow/novo-repositorio.md`).
 
 ## Estrutura
 
@@ -35,6 +35,7 @@ Depois, no repositório novo:
 | `.github/workflows/release.yml` | Release a cada merge na `main` e publicação no PyPI (trusted publishing, environment `pypi`) |
 | `.github/workflows/code-standardize.yml` | Em PR pronto para a `main` e em push na `epic/**`: o bot ordena os imports com o Ruff e atualiza o grafo (`graphify-out/`) na própria branch |
 | `.graphifyignore` | O que o graphify não lê |
+| `.github/codeql-config.yml` | O que o CodeQL não analisa (`tests/`). Só vale depois de ligar o CodeQL no repositório |
 | `.github/workflows/dev-release.yml` | Dev release manual `X.Y.Z-dev.N`, só como pre-release no GitHub |
 
 ## Versionamento
