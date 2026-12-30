@@ -1,5 +1,6 @@
 # MC-Module-Template
 
+[![CI](https://img.shields.io/github/actions/workflow/status/Maria-Cacau/MC-Module-Template/release.yml?branch=main&event=push&label=CI)](https://github.com/Maria-Cacau/MC-Module-Template/actions/workflows/release.yml?query=branch%3Amain)
 ![Python](https://img.shields.io/badge/python-3.13+-blue?logo=python)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-brightgreen)](./LICENSE)
 
